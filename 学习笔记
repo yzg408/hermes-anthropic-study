@@ -1,0 +1,11 @@
+Anthropic模型学习笔记：
+1. 模型系列：Claude 3系列（Haiku, Sonnet, Opus）、Claude 2系列
+2. 特点：强大的推理能力、长上下文（最高200K tokens）、良好的指令遵循和减少幻觉
+3. API特征：使用x-api-key认头，需要anthropic-version头（如2023-06-01）
+4. 在Hermes中使用：需要安装anthropic provider插件（plugins/model-providers/anthropic/）
+5. 插件作用：提供AnthropicProfile类，处理API调用、模型列表获取等
+6. 常用模型别名：claude, claude-oauth, claude-code
+7. 默认辅助模型：通常设置为较快速廉价的模型如Haiku用于后台任务
+8. 优势：在复杂推理、代码生成、创意写作方面表现突出
+9. 注意点：费用较高，需要合理控制使用量
+10. 与其他模型比较：比GPT-4在某些推理任务更强，但可能在某些特定领域不如专业模型
